@@ -46,7 +46,7 @@ Translating the Python model into physical logic gates using SystemVerilog. This
   * [IIT Madras: Digital System Design Lectures](https://youtu.com/TiAB8RZIdlk?si=DLLzNYkI-B9C4o9b)
   * [Marco's RISC-V Processor Design Course](https://www.youtube.com/playlist?list=PLB5Z-U4c9FXYbAibn4c6oD0I5Z_yYh8q9) (Note: Check for specific playlist link)
   * [NPTEL: Hardware Modeling using Verilog](https://nptel.ac.in/courses/106105165)
-  * [YSYX (One Student One Chip) Pipeline](https://ysyx.oscc.cc/en/)
+
 
 ### Phase 3: Systems & SoC Integration
 *Status: [Upcoming 📅]*
